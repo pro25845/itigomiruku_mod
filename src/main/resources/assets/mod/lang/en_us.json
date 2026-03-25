@@ -1,0 +1,13 @@
+{
+  "itemGroup.mod": "Example Mod Tab",
+  "block.mod.example_block": "Example Block",
+  "item.mod.example_item": "Example Item",
+
+  "mod.configuration.title": "いちごミルクMod Configs",
+  "mod.configuration.section.mod.common.toml": "いちごミルクMod Configs",
+  "mod.configuration.section.mod.common.toml.title": "いちごミルクMod Configs",
+  "mod.configuration.items": "Item List",
+  "mod.configuration.logDirtBlock": "Log Dirt Block",
+  "mod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "mod.configuration.magicNumber": "Magic Number"
+}
